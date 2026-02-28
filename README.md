@@ -1,8 +1,8 @@
-#Raspberry Pi Web Server – TamilMedCare Online Pharmacy
+# Raspberry Pi Web Server – TamilMedCare Online Pharmacy
 
 A lightweight web server built using Raspberry Pi 4 and Apache2, hosting a custom-designed online pharmacy website called TamilMedCare. This project demonstrates how Raspberry Pi can be used as a low-cost, efficient web hosting platform.
 
-#Table of Contents
+# Table of Contents
 
 Project Overview
 
@@ -38,7 +38,7 @@ Demonstrate real-world web server deployment using embedded systems
 
 The hosted website is an Online Pharmacy Interface with medicine listing and prescription upload option.
 
-#Features
+# Features
 
 Apache2 Web Server setup
 
@@ -54,7 +54,7 @@ Hosted locally on Raspberry Pi
 
 Accessible via browser using IP address
 
-#Hardware Requirements
+# Hardware Requirements
 
 Raspberry Pi 4
 
@@ -66,7 +66,7 @@ Internet Connection
 
 Laptop / PC
 
-#Software Requirements
+# Software Requirements
 
 Raspberry Pi OS (Linux)
 
@@ -76,7 +76,7 @@ Terminal
 
 Web Browser
 
-#Installation and Setup
+# Installation and Setup
 Step 1: Open Terminal
 sudo su
 Step 2: Install Apache
@@ -120,7 +120,7 @@ RaspberryPi-Web-Server/
 └── Images/
     ├── output.png
     └── raspberrypi.png
-#Website Preview
+# Website Preview
 
 Features included:
 
@@ -134,7 +134,7 @@ Upload prescription
 
 Responsive design
 
-#Learning Outcomes
+# Learning Outcomes
 
 After completing this project, you will understand:
 
@@ -148,7 +148,7 @@ How IP based hosting works
 
 Basic web development
 
-#Future Improvements
+# Future Improvements
 
 Possible upgrades:
 
@@ -162,7 +162,7 @@ Payment gateway integration
 
 Make it public using port forwarding
 
-#Author
+# Author
 
 Sriram Kannan S
 
@@ -170,10 +170,10 @@ Electronics and Communication Engineering
 
 Raspberry Pi Project
 
-#If you like this project
+# If you like this project
 
 Star the repository
 
-#License
+# License
 
 This project is for educational purposes.
